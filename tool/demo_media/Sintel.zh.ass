@@ -1,0 +1,15 @@
+[Script Info]
+Title: Solara demo subtitle
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei UI,44,&H00F7FBF9,&H000000FF,&H00151E1B,&H80000000,0,0,0,0,100,100,0,0,1,2,1,2,36,36,42,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:03.30,Default,,0,0,0,,{\fad(180,180)}本地片库，也能拥有完整的字幕体验。
+Dialogue: 0,0:00:03.60,0:00:06.80,Default,,0,0,0,,{\fad(180,180)}ASS 样式会由播放内核直接渲染。
+Dialogue: 0,0:00:07.10,0:00:09.50,Default,,0,0,0,,{\fad(180,180)}暂停或退出时，进度会立即落盘。

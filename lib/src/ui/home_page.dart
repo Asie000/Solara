@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
@@ -319,6 +320,18 @@ class _HomePageState extends State<HomePage> {
                     controller.isScanning ? controller.scanLabel : '扫描全部',
                   ),
                 ),
+                if (videos.isNotEmpty) ...[
+                  const SizedBox(width: 8),
+                  OutlinedButton.icon(
+                    key: const ValueKey('home-random-pick'),
+                    onPressed: () {
+                      final picked = videos[math.Random().nextInt(videos.length)];
+                      unawaited(openLocalDetails(context, controller, picked));
+                    },
+                    icon: const Icon(Icons.shuffle, size: 18),
+                    label: const Text('随机看一部'),
+                  ),
+                ],
                 const Spacer(),
                 FilledButton(
                   onPressed: controller.isScanning
